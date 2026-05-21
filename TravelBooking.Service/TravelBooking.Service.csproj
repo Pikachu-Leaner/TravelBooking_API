@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>TravelBooking.Service</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TravelBooking.Repository\TravelBooking.Repository.csproj" />
+    <ProjectReference Include="..\TravelBooking.Model\TravelBooking.Model.csproj" />
+    <ProjectReference Include="..\TravelBooking.Core\TravelBooking.Core.csproj" />
+  </ItemGroup>
+
+</Project>
